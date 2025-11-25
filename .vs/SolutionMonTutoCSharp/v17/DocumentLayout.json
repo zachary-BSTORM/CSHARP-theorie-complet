@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\LesBasesC#\\PrepaLesBases\\Tuto\\SolutionMonTutoCSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C895CE2-4087-475D-A1E4-38A2C0A7CF40}|MonTutoCSharp\\MonTutoCSharp.csproj|c:\\users\\zb\\desktop\\bstorm\\back-end\\c#\\lesbasesc#\\prepalesbases\\tuto\\solutionmontutocsharp\\montutocsharp\\2.les fondamentaux\\les m\u00E9thodes\\lesmethodesoufonctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C895CE2-4087-475D-A1E4-38A2C0A7CF40}|MonTutoCSharp\\MonTutoCSharp.csproj|solutionrelative:montutocsharp\\2.les fondamentaux\\les m\u00E9thodes\\lesmethodesoufonctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C895CE2-4087-475D-A1E4-38A2C0A7CF40}|MonTutoCSharp\\MonTutoCSharp.csproj|c:\\users\\zb\\desktop\\bstorm\\back-end\\c#\\lesbasesc#\\prepalesbases\\tuto\\solutionmontutocsharp\\montutocsharp\\1.les bases\\6.casting de donn\u00E9es\\castdedonn\u00E9es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C895CE2-4087-475D-A1E4-38A2C0A7CF40}|MonTutoCSharp\\MonTutoCSharp.csproj|solutionrelative:montutocsharp\\1.les bases\\6.casting de donn\u00E9es\\castdedonn\u00E9es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LesMethodesOuFonctions.cs",
+              "DocumentMoniker": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\LesBasesC#\\PrepaLesBases\\Tuto\\SolutionMonTutoCSharp\\MonTutoCSharp\\2.Les Fondamentaux\\Les M\u00E9thodes\\LesMethodesOuFonctions.cs",
+              "RelativeDocumentMoniker": "MonTutoCSharp\\2.Les Fondamentaux\\Les M\u00E9thodes\\LesMethodesOuFonctions.cs",
+              "ToolTip": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\LesBasesC#\\PrepaLesBases\\Tuto\\SolutionMonTutoCSharp\\MonTutoCSharp\\2.Les Fondamentaux\\Les M\u00E9thodes\\LesMethodesOuFonctions.cs",
+              "RelativeToolTip": "MonTutoCSharp\\2.Les Fondamentaux\\Les M\u00E9thodes\\LesMethodesOuFonctions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T13:46:43.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CastDeDonn\u00E9es.cs",
+              "DocumentMoniker": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\LesBasesC#\\PrepaLesBases\\Tuto\\SolutionMonTutoCSharp\\MonTutoCSharp\\1.Les Bases\\6.Casting de donn\u00E9es\\CastDeDonn\u00E9es.cs",
+              "RelativeDocumentMoniker": "MonTutoCSharp\\1.Les Bases\\6.Casting de donn\u00E9es\\CastDeDonn\u00E9es.cs",
+              "ToolTip": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\LesBasesC#\\PrepaLesBases\\Tuto\\SolutionMonTutoCSharp\\MonTutoCSharp\\1.Les Bases\\6.Casting de donn\u00E9es\\CastDeDonn\u00E9es.cs",
+              "RelativeToolTip": "MonTutoCSharp\\1.Les Bases\\6.Casting de donn\u00E9es\\CastDeDonn\u00E9es.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T13:46:28.717Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
